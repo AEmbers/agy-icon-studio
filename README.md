@@ -100,4 +100,4 @@ node bin/icon-studio.mjs revert --dir <plugin-dir>
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 AEmbers
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 AEmbers
